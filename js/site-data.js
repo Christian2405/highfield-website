@@ -1,6 +1,6 @@
 // ============================================================
 // HIGHFIELD COUNTRY ESTATE — SITE CONTENT
-// Published from the Staff Dashboard on 2026-12-03T21:11:25.098Z
+// Published from the Staff Dashboard on 2026-12-03T21:13:24.590Z
 // ============================================================
 window.SITE_DATA = {
   "awards": [
