@@ -1,6 +1,6 @@
 // ============================================================
 // HIGHFIELD COUNTRY ESTATE — SITE CONTENT
-// Published from the Staff Dashboard on 2026-09-18T03:03:42.219Z
+// Published from the Staff Dashboard on 2026-12-03T21:11:25.098Z
 // ============================================================
 window.SITE_DATA = {
   "awards": [
@@ -280,7 +280,7 @@ window.SITE_DATA = {
     "contact.para4": "The Occupation Right Agreement is the most common form of occupation and ownership in retirement villages in New Zealand. It gives you the right to occupy your chosen villa for your lifetime, and the right to enjoy the land, buildings and facilities intended for common use in the village.",
     "contact.para5": "All villages are governed by the Retirement Villages Act 2003. Under this Act, you are required to get independent legal advice before signing an occupation right agreement.",
     "contact.para6": "Under the Retirement Villages Act there is a 15 working day cooling off period after you have signed the Occupation Right Agreement with your Lawyer. During this period you can cancel your agreement without any deductions, and receive your full deposit back with interest.",
-    "contact.para7": "Costs include the purchase price of your villa, the Village Outgoings fee (a weekly payment of $195 covering the running of the village), and the Village Contribution. You are also responsible for internal maintenance of your villa and personal expenses such as food, power, phone bills, and contents insurance.",
+    "contact.para7": "Costs include the purchase price of your villa, the Village Outgoings fee (a weekly payment of $201 covering the running of the village), and the Village Contribution. You are also responsible for internal maintenance of your villa and personal expenses such as food, power, phone bills, and contents insurance.",
     "contact.para8": "The Village Contribution covers the cost of providing village facilities, on-going development, and maintenance costs not covered by the Village Outgoings fee. At Highfield Country Estate, it accrues at a rate of 10% per year up to a maximum of 3 years (equating to 30% of your initial purchase price). It is not charged until termination of the Occupation Right Agreement and your villa is re-sold.",
     "contact.para9": "Highfield Country Estate management requires that you must be over 65 years of age, and at the time you purchase an Occupation Right Agreement you must be in good health.",
     "contact.para10": "Yes! Your villa at Highfield Country Estate is your home, and family and friends are encouraged to visit as often as they wish. You can entertain them in your villa or in the community centre, where your guests are welcome to use the facilities as long as you are present with them.",
